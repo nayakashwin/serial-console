@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Launcher for the Serial Console GUI.
+set -euo pipefail
+APP_DIR="$HOME/apps/serial-console"
+PYTHON=/usr/bin/python3
+
+if [ ! -x "$PYTHON" ]; then
+  echo "serial-console: $PYTHON not found" >&2
+  exit 1
+fi
+if ! "$PYTHON" -c 'import tkinter, serial' 2>/dev/null; then
+  echo "serial-console: missing deps. Install with:" >&2
+  echo "  sudo apt-get install -y python3-tk python3-serial" >&2
+  exit 1
+fi
+
+exec "$PYTHON" "$APP_DIR/serial_console.py" "$@"

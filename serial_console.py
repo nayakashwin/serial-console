@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Arduino Serial Console — a small desktop app for talking to an Arduino over USB.
+Serial Console — a small desktop app for talking to an Arduino over USB.
 
 Works as a monitor (everything the board prints shows up live, optionally saved
 to a file) and as a request/response tool (type a command, send it, watch the
 reply land in the same log).
 
 Usage:
-    arduino-serial-gui [--port /dev/ttyACM0] [--baud 115200]
+    serial-console [--port /dev/ttyACM0] [--baud 115200]
 """
 
 import argparse
@@ -22,7 +22,7 @@ from tkinter.scrolledtext import ScrolledText
 import serial
 from serial.tools import list_ports
 
-APP_TITLE = "Arduino Serial Console"
+APP_TITLE = "Serial Console"
 DEFAULT_BAUD = 115200
 BAUD_CHOICES = (9600, 19200, 38400, 57600, 115200, 230400, 250000, 500000, 1000000)
 
