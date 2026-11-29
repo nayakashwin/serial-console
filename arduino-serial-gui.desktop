@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Arduino Serial Console
+GenericName=Serial Terminal
+Comment=Talk to an Arduino over USB serial
+Exec=/home/dietpi/.local/bin/arduino-serial-gui
+Icon=utilities-terminal
+Terminal=false
+Categories=Development;Electronics;
+Keywords=arduino;serial;uart;usb;console;terminal;
